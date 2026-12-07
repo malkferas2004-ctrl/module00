@@ -1,0 +1,151 @@
+MESSAGE 1
+
+Tool used:claude
+Original prompt:write me an email for my boss
+Result:
+Hi Marek,
+
+I wanted to give you an early, honest update on the AUBE launch for Bazar Betelgeuse, planned in 6 weeks.
+
+The project is not tracking to plan. The main issues right now are:
+
+- [Issue 1, e.g. design changes from Sofia still open]
+- [Issue 2, e.g. production lead times from Thomas]
+- [Issue 3, e.g. delivery schedule to the 35 shops with Aiko]
+
+I'm working with Sofia, Thomas, Aiko and Léo on a recovery plan and will share it with you by [date]. In the meantime, I'd like 30 minutes with you this week to agree on priorities and decide whether any scope or dates need to move.
+
+One more thing to keep in view: my move to Magrathea with the HQ relocation lands in 5 weeks, one week before the launch. I'm fully committed to both, but I'd like us to plan coverage for that period now so nothing slips.
+
+When are you free to talk?
+
+Best,
+[Your name]
+
+
+Improved prompt:write  an email for my boss Mark how Lumio's move to Magrathea will work exact date and
+time, what everyone has to prepare, what is covered
+
+
+Result:Hi Marek,
+
+I'm planning my own move to Magrathea (in 5 weeks) alongside the AUBE launch for Bazar Betelgeuse, and I need a few details on how the company move will work so I can plan the team's time properly.
+
+Could you confirm:
+
+1. Timing
+- The exact date and time of the move, and of departure and arrival
+- Whether the office is closed during the transition, and for how long
+- When we are expected to be operational again on Magrathea
+
+2. What each person has to prepare
+- Documents or paperwork required (travel, residence, work permits)
+- What we should pack or hand over, and any deadlines
+- Anything specific for the team (Sofia, Thomas, Aiko, Léo) and for equipment, stock and samples
+
+3. What the company covers
+- Transport for staff and family (I have a partner and two children, aged 9 and 6)
+- Shipping of belongings and the weight or volume allowed
+- Temporary housing, relocation allowance, and any costs we pay ourselves
+- Pension, contract and salary implications of the transfer
+
+I'd also like to talk about how the move week affects the AUBE launch, which is planned one week after we arrive, so we can protect that date.
+
+Could you send this information, or point me to the right document or contact, by [date]? A short meeting would work too.
+
+Thank you,
+[Your name]
+
+What made the difference:make prompt more spisific and detailed for my needs or my perpus(give more details like time what each person have to prepare andso on)
+
+
+
+
+
+MESSAGE 2
+
+Tool used:claude
+Original prompt: dinner idea
+Result:
+Here's a nut-free menu for five that the kids should enjoy too:
+Main: Slow-roasted chicken with lemon, garlic and herbs, served with roast potatoes and carrots. It's easy to make ahead, and everyone at the table will eat it.
+Starter: Tomato and mozzarella salad with basil and olive oil. Use a simple dressing instead of pesto, which usually contains pine nuts or other nuts.
+
+Dessert: Baked apples with cinnamon and oats, or a plain chocolate mousse. Check the chocolate label, because many bars carry "may contain nuts" warnings.
+
+Since Sam is allergic, a few precautions matter more than the recipes:
+
+Read the labels on every packaged item (stock, sauces, bread, chocolate, ice cream), including the "may contain traces" lines.
+Wash the chopping boards, pans and utensils well if anything with nuts has been cooked in your flat recently.
+Skip nut oils, nut butters and granola-type toppings entirely.
+Ask Sam whether her allergy covers all tree nuts, peanuts, or both, and whether she has any other restrictions.
+
+One-pot tomato pasta with spinach
+One pan, one spoon, about 20 minutes. Kid-friendly and easy to wash up when your kitchen is half packed.
+
+Improved prompt:give me a dinner idea for my household of 4, including 2 children, quick to make between two moving boxes
+
+Result:
+
+INGREDIENTS
+• 320 grams short pasta (penne or fusilli)
+• 400 grams canned chopped tomatoes
+• 600 milliliters water
+• 2 tablespoons olive oil
+• 2 garlic cloves, minced
+• 100 grams baby spinach
+• 60 grams grated cheese (parmesan or cheddar)
+• 1 teaspoon salt
+
+STEPS
+1. Start the base: Heat 2 tablespoons olive oil in a large deep pan over medium heat. Add 2 garlic cloves, minced and stir for 30 seconds until fragrant. (1 minute)
+2. Add everything but the spinach: Pour in 400 grams canned chopped tomatoes and 600 milliliters water, then add 320 grams short pasta (penne or fusilli) and 1 teaspoon salt. Stir and bring to a boil. (3 minutes)
+3. Simmer: Reduce to a steady simmer and cook uncovered, stirring every couple of minutes, until the pasta is tender and the sauce has thickened. (11 minutes)
+4. Finish: Stir in 100 grams baby spinach until wilted, then add 60 grams grated cheese (parmesan or cheddar). Taste and serve straight from the pan. (2 minutes)
+
+NOTES
+Swap in any leftover veg (peas, courgette, sweetcorn) or add a can of drained tuna or chickpeas for protein. For picky kids, blend the sauce smooth before adding the spinach. Use paper plates if the dishes are already packed.
+
+What made the difference:give hime exstra details like number of person person if you wont meal to be sutiabal to shiled you may add what you prefear 
+
+
+
+ 
+MESSAGE 3
+Tool used:claude
+
+Original prompt:explain pensions
+
+Result:A pension is money set aside during your working life so you have an income when you stop working. There are three main kinds.State pension. The government pays it, usually from retirement age. It's funded by taxes and social contributions from people currently working. The amount often depends on how many years you contributed.
+
+Workplace (occupational) pension. Your employer sets it up, and you and usually the employer both pay in. There are two main types:
+
+Defined contribution: you and your employer pay into a pot that is invested. What you get depends on how much went in and how the investments performed. This is the most common type now.
+Defined benefit: the employer promises a set income in retirement, usually based on your salary and years of service. The employer carries the investment risk. These are rarer today.
+
+Personal pension. You open and fund it yourself, which is common for freelancers or as a top-up to other pensions.
+
+A few ideas apply to almost all of them:
+
+Contributions often get tax advantages, and employer contributions are effectively extra pay, so it's usually worth paying in enough to receive the full employer match.
+Compound growth means money invested early grows much more than money added late.
+Retirement age and access: you can usually only take the money from a minimum age, and then either as a lump sum, regular withdrawals, or an annuity (a guaranteed income for life).
+Fees and investment choices can change your final pot a lot over decades.
+
+All of this depends heavily on the country, and I'm not a financial advisor, so check the rules that apply to you. In your scenario, the move matters: when Lumio relocates to Magrathea, you'd want to know whether your pension stays with the company, can be transferred, or is affected by working under a different jurisdiction. HR can answer that.
+
+Improved prompt:my child 9 year old, asked me why their grandmother
+doesn't work any more  help me to explain pensions make it as simple as you can t be understand to my child
+
+Result:When Grandma was younger, she worked for many, many years. Every month, a little bit of the money she earned went into a special savings pot, and the government and her workplace added some too. Now she's older and has earned a rest, so she doesn't have to go to work any more. Instead, that special pot pays her a bit of money every month, so she can buy food, pay for her home, and enjoy her free time. That money is called a pension. It's like a thank-you for all the years she worked."
+
+If your child asks more, these short answers help:
+
+"Why can't she just keep working?" She can if she wants to, but many people get tired as they get older, and they'd like time for family, hobbies and rest.
+"Where does the money come from?" From the savings she made while she worked, plus money from people who are working now. When you grow up and work, you'll help pay for other people's pensions, and someone will help pay for yours.
+"Will I get one?" Yes, one day, after a very long time. For now, your job is to go to school and learn.
+
+An everyday comparison may also help: a pension is like saving your pocket money in a jar for years, and then, when you stop earning, taking a little out each week to spend.
+
+What made the difference: give AI all scenario who asked me ,how old is and asked him to simplify it to be suitable for chid
+

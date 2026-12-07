@@ -1,0 +1,48 @@
+# **Analysis of the tenancy agreement – Judy Abut**
+
+Based on the tenancy agreement and the Housing Code of the Galactic Union, here are the answers following the requested structure.
+
+## **1. NOTICE PERIOD IN THE LEASE**
+
+The lease requires a **three-month notice period**, according to Article 6.1 of the tenancy agreement.
+
+However, Article L-212 of the Housing Code also establishes a three-month notice period, except in specific cases where a reduced notice period applies.
+
+## **2. REDUCED NOTICE PERIOD**
+
+- **Possible:** Yes.
+- **Reason(s):** The flat is located in Light City (Ursa Minor Beta), which is officially listed as a high-demand rental area.
+- **Article(s) of the Housing Code:** Article L-213, paragraph 1.
+
+According to this article, tenants living in high-demand rental areas are entitled to a reduced notice period of **one month**.
+
+The tenant must mention this reason in the notice letter and provide supporting evidence when sending it.
+
+## **3. EARLIEST DEPARTURE**
+
+- **Letter sent:** 7 December 7412 (today).
+- **Estimated receipt by the landlord:** Within approximately 2–7 days, assuming normal postal delivery.
+- **Earliest possible departure:** One month after the landlord receives the letter (approximately 9–14 January 7413).
+- **Compatible with the move in 5 weeks:** Yes.
+- **Explanation:** According to Article L-214, the notice period starts on the day the landlord receives the letter, not the day it is sent. Therefore, Judy can leave after completing the one-month notice period, which should be before her planned move in five weeks.
+
+According to Article L-215, Judy only has to pay rent and charges during the notice period, unless a new tenant occupies the flat earlier with the landlord's agreement.
+
+## **4. FORBIDDEN CLAUSES**
+
+| Lease clause (article) | What it says                                                                | Housing Code article that forbids it |
+| ---------------------- | --------------------------------------------------------------------------- | ------------------------------------ |
+| Article 4.1            | Requires the tenant to pay rent exclusively by direct debit.                | Article L-220 (a)                    |
+| Article 4.2            | Imposes a 10% penalty per week for late rent payments.                      | Article L-220 (b)                    |
+| Article 7.3            | Requires the tenant to take out insurance exclusively with VOGON INSURANCE. | Article L-220 (d)                    |
+| Article 7.5            | Completely forbids keeping pets in the flat.                                | Article L-220 (c)                    |
+
+**Important note:** Under Article L-220, these forbidden clauses are considered unwritten and have no legal effect. The rest of the tenancy agreement remains valid. The pet restriction has an exception for dangerous species.&#x20;
+
+housing_code(1).txt
+
+
+
+**Correction regarding the moving date:** Five weeks after 7 December is 11 January 7413. Therefore, the move is compatible only if the landlord receives the letter by approximately 11 December. If receipt takes longer, Judy may have to pay rent beyond her planned moving date.
+
+**Conclusion:** Judy is entitled to one month's notice because she lives in Light City. She should send the letter by recorded delivery with acknowledgement of receipt as soon as possible and keep proof of delivery.
